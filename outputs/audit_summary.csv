@@ -1,0 +1,16 @@
+Audit Metric,Value
+Total XML reports,3955
+Successfully parsed XML,3955
+XML parsing errors,0
+Reports with image references,3851
+Reports without image references,104
+Image-report associations,7470
+Unique image IDs,7470
+Referenced images found,7470
+Missing findings,514
+Missing impressions,31
+Missing comparison,1166
+Missing patient IDs,3851
+Missing study IDs,3851
+Explicit no comparison,835
+Comparison text available,1850

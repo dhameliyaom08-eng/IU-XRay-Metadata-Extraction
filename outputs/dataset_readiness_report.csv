@@ -1,0 +1,27 @@
+Metric,Value
+Dataset,IU X-Ray
+Modality,Chest X-Ray
+Modality code,7
+Total XML reports,3955
+Successfully parsed XML reports,3955
+Reports with image references,3851
+Reports without image references,104
+Total image-report associations,7470
+Unique images,7470
+Images without reports,0
+Missing image files,0
+Corrupted images,0
+Duplicate report-image pairs,0
+Reports with Findings,3337
+Reports with Impression,3820
+Reports with both sections,3331
+Reports with Findings only,6
+Reports with Impression only,489
+Reports with neither section,25
+Primary candidate reports,3826
+Strict candidate reports,3331
+Patient IDs available,0
+Study IDs available,0
+Findings reports with XXXX placeholders,1426
+Impression reports with XXXX placeholders,644
+License metadata,CC BY-NC-ND 4.0 (XML declaration)

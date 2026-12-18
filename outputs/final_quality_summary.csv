@@ -1,0 +1,12 @@
+Metric,Value
+Total image-report associations,7470
+Unique reports,3851
+Unique images,7470
+Existing image paths,7470
+Missing image paths,0
+Reports with Findings,3337
+Reports with Impression,3820
+Reports with both sections,3331
+Reports with at least one section,3826
+Reports with neither section,25
+Duplicate report-image pairs,0
