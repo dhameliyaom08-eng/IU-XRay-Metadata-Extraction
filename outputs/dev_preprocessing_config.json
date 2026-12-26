@@ -1,0 +1,24 @@
+{
+    "image_size": [
+        256,
+        256
+    ],
+    "color_mode": "grayscale",
+    "input_range": [
+        0,
+        255
+    ],
+    "output_range": [
+        0.0,
+        1.0
+    ],
+    "output_dtype": "float32",
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "gamma": 1.0,
+    "padding_value": 0.0,
+    "resize_method": "LANCZOS",
+    "aspect_ratio_preserved": true,
+    "padding_method": "center",
+    "exif_orientation_corrected": true
+}

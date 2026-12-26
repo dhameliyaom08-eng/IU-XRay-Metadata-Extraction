@@ -1,8 +1,17 @@
-
-pandas
+# Data processing
 numpy
-matplotlib
+pandas
+
+# Image processing
 Pillow
+
+# Visualization
+matplotlib
+
+# XML processing
 lxml
+
+# Notebook environment
 jupyter
 notebook
+ipykernel

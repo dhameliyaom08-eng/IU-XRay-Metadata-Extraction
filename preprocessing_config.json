@@ -1,0 +1,35 @@
+{
+    "image_size": [
+        256,
+        256
+    ],
+    "color_mode": "grayscale",
+    "input_pixel_range": [
+        0,
+        255
+    ],
+    "normalization": "pixel_value / 255.0",
+    "output_pixel_range": [
+        0.0,
+        1.0
+    ],
+    "output_dtype": "float32",
+    "brightness": 1.0,
+    "contrast": 1.0,
+    "gamma": 1.0,
+    "resize_method": "LANCZOS",
+    "aspect_ratio": "preserved",
+    "padding": "center",
+    "padding_value": 0,
+    "orientation": "EXIF transpose",
+    "horizontal_flip": false,
+    "vertical_flip": false,
+    "processing_order": [
+        "EXIF orientation correction",
+        "grayscale conversion",
+        "intensity transformations",
+        "aspect-ratio-preserving resize",
+        "center padding",
+        "normalization"
+    ]
+}

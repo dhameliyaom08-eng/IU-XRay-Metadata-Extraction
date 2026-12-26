@@ -1,0 +1,22 @@
+{
+    "total_images": 7470,
+    "successful_images": 7470,
+    "failed_images": 0,
+    "success_percentage": 100.0,
+    "processing_time_seconds": 214.91,
+    "target_image_size": [
+        256,
+        256
+    ],
+    "output_dtype": "float32",
+    "output_range": [
+        0.0,
+        1.0
+    ],
+    "validation_checks": [
+        "correct_shape",
+        "correct_dtype",
+        "finite_values",
+        "correct_range"
+    ]
+}
